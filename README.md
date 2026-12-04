@@ -1,5 +1,7 @@
 # Priya Patel · Career fieldnotes
 
+Github Pages Link: https://priyabriya.github.io/IS218-Career-Research
+
 Open `index.html` to browse the Portfolio draft. Use the presentation selector for Field notebook and Systems board, which share one set of content. `index.html?view=systems` opens the board directly. Current case studies are at `#cases` and the résumé draft is at `#resume`. The [project record](index.html#record) is part of the site. Edit the same record as review evidence arrives.
 
 ## Publish on GitHub Pages
