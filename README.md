@@ -1,15 +1,19 @@
-# Priya Patel · Career fieldnotes
-
-Github Pages Link: https://priyabriya.github.io/IS218-Career-Research
+# Priya Patel · Career portfolio draft
 
 Open `index.html` to browse the Portfolio draft. Use the presentation selector for Field notebook and Systems board, which share one set of content. `index.html?view=systems` opens the board directly. Current case studies are at `#cases` and the résumé draft is at `#resume`. The [project record](index.html#record) is part of the site. Edit the same record as review evidence arrives.
 
-## Publish on GitHub Pages
+## Published site
 
-1. Extract the ZIP. Upload the extracted files to [your Portfolio repository](https://github.com/priyabriya/IS218-Career-Research) at its root on `main`. Include `.github/ISSUE_TEMPLATE/partner-review.md` and `.nojekyll`. The root should contain `index.html` directly.
-2. In Settings → Pages, choose **Deploy from a branch**, **main** and **/(root)**. Save. [GitHub publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-3. Open the address GitHub displays after deployment. Check navigation, all three role disclosures and their source links. Copy the site and repository addresses. Append `#record` to the site address for the project-record link.
-4. When the separate Creative Project Plan site exists, replace the pending text under Related work with its real link. Add a return link there and test both directions.
+GitHub Pages address listed in the repository README — https://priyabriya.github.io/IS218-Career-Research/
+
+The site address is present, but its live response and its browser navigation still need confirmation. After committing an update, open the address above and check the case studies and résumé links on the live page.
+
+## Updating GitHub Pages
+
+1. Upload updated site files to the root of [the Portfolio repository](https://github.com/priyabriya/IS218-Career-Research) on `main`. Keep `index.html`, `style.css`, and `presentation.js` together at the root.
+2. Confirm Settings → Pages still uses **Deploy from a branch**, **main** and **/(root)**. GitHub Pages publishes updates from the configured source. [GitHub publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+3. After the deployment completes, visit the Pages address above. Open Case studies and Résumé from the page navigation and confirm each section appears. Try both presentation options.
+4. Signal Garden is still awaiting its published URL. Add that exact address under Related work here, and add a return link to this Portfolio site in Signal Garden. Test both directions on the published sites before closing issue #1.
 
 ## In-class review
 
@@ -23,4 +27,4 @@ Review 1 deadline as supplied — Thursday, November 12, 2026, 2:30 p.m. Eastern
 
 ## Current checkpoint status
 
-Three case-study drafts and a résumé draft are included. LinkedIn is linked. The supplied Portfolio repository is linked in the résumé and project record. Publication, companion-site cross-links, source project artifacts, partner feedback and reviewer retry remain pending. Employer sources retain their November 12 review date.
+Three case-study drafts and a résumé draft are included. The repository README lists the GitHub Pages address above. Live loading and case-study/résumé navigation checks remain to be recorded. The Signal Garden address and reciprocal link are pending, as are source project artifacts, partner feedback and reviewer retry. Employer sources retain their November 12 review date.
