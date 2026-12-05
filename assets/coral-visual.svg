@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" fill="none">
+  <defs><linearGradient id="water" x1="600" y1="0" x2="600" y2="660" gradientUnits="userSpaceOnUse"><stop stop-color="#D7E9E7"/><stop offset=".65" stop-color="#AFCFD0"/><stop offset="1" stop-color="#7DAEB5"/></linearGradient></defs>
+  <rect width="1200" height="660" rx="20" fill="url(#water)"/>
+  <circle cx="988" cy="117" r="75" fill="#FFF3D9" opacity=".85"/>
+  <path d="M0 473c125-54 234-53 363 9 156-74 284-62 435 8 159-68 286-62 402 3v167H0V473Z" fill="#83AAAB"/>
+  <path d="M0 535c155-63 284-35 404 35 136-70 250-84 367-31 154-69 292-47 429 14v107H0V535Z" fill="#577F88"/>
+  <path d="M222 529c-20-60-16-99 9-132 11 36 16 67 12 97 14-58 44-90 87-100-8 46-29 82-60 108 46-26 81-25 108 4-37 31-78 39-124 27m418-8c-15-58-9-99 20-132 8 36 10 66 4 95 19-56 50-84 92-90-12 44-36 77-69 101 48-22 82-17 106 14-39 27-81 31-125 15m-287-1c-9-57 2-97 35-125 4 36 2 66-8 94 25-53 59-77 101-79-17 42-44 70-81 89 50-16 83-5 101 28-42 22-84 20-126 2" stroke="#E78B79" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M146 194c16-16 32-16 48 0m183-65c13-13 26-13 39 0m347 72c13-13 26-13 39 0m204-85c17-17 34-17 51 0" stroke="#F8FBF7" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <path d="M139 293c49-33 90-33 124 0m683-11c38-26 73-26 105 0" stroke="#F1F8F3" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+  <circle cx="310" cy="392" r="8" fill="#FFF2DA"/><circle cx="862" cy="351" r="7" fill="#FFF2DA"/><circle cx="495" cy="486" r="6" fill="#FFF2DA"/>
+</svg>

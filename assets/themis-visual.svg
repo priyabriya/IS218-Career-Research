@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" fill="none">
+  <defs><linearGradient id="a" x1="0" y1="0" x2="1200" y2="660" gradientUnits="userSpaceOnUse"><stop stop-color="#EAE3F3"/><stop offset="1" stop-color="#DCE9E8"/></linearGradient><linearGradient id="b" x1="327" y1="223" x2="877" y2="445" gradientUnits="userSpaceOnUse"><stop stop-color="#9276A5"/><stop offset="1" stop-color="#D88478"/></linearGradient></defs>
+  <rect width="1200" height="660" rx="20" fill="url(#a)"/>
+  <circle cx="1030" cy="111" r="84" fill="#FFF6E8" opacity=".8"/>
+  <path d="M0 537c174-103 270-67 402-7 155-102 290-73 423-8 126-82 255-56 375 4v134H0V537Z" fill="#BCCFCA" opacity=".5"/>
+  <rect x="92" y="124" width="253" height="390" rx="16" fill="#FFFCFA" stroke="#D1C4D9" stroke-width="3"/>
+  <text x="124" y="177" fill="#51475B" font-family="Arial,sans-serif" font-size="23" font-weight="700">REVIEW IN</text>
+  <rect x="123" y="204" width="187" height="91" rx="11" fill="#F2EEF5"/>
+  <path d="M143 234h146M143 254h122M143 274h131" stroke="#B8AABD" stroke-width="8" stroke-linecap="round"/>
+  <rect x="123" y="317" width="187" height="64" rx="11" fill="#F8F1ED"/>
+  <path d="M144 341h132M144 359h94" stroke="#CBA7A0" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="177" cy="435" r="9" fill="#83718F"/><circle cx="217" cy="435" r="9" fill="#D78379"/><circle cx="257" cy="435" r="9" fill="#9FBAB2"/>
+  <path d="M371 318c45 0 67 0 93 0" stroke="#7F6A8D" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 12"/>
+  <path d="m451 304 17 14-17 14" stroke="#7F6A8D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="494" y="179" width="265" height="277" rx="18" fill="#FFFCFA" stroke="#D1C4D9" stroke-width="3"/>
+  <rect x="529" y="215" width="195" height="63" rx="13" fill="url(#b)"/>
+  <text x="554" y="254" fill="white" font-family="Arial,sans-serif" font-size="19" font-weight="700">SENTIMENT MODEL</text>
+  <path d="M555 311h145M555 336h114M555 361h132" stroke="#DED5E3" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="558" cy="405" r="8" fill="#C77672"/><circle cx="589" cy="405" r="8" fill="#9FBAB2"/><circle cx="620" cy="405" r="8" fill="#83718F"/>
+  <path d="M783 318c45 0 69 0 94 0" stroke="#7F6A8D" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 12"/>
+  <path d="m863 304 17 14-17 14" stroke="#7F6A8D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="908" y="220" width="208" height="197" rx="18" fill="#FFFCFA" stroke="#D1C4D9" stroke-width="3"/>
+  <text x="940" y="263" fill="#51475B" font-family="Arial,sans-serif" font-size="17" font-weight="700">PATTERNS</text>
+  <path d="M945 373v-33m40 33v-66m40 66v-104" stroke="#8E779A" stroke-width="21" stroke-linecap="round"/>
+  <path d="M939 391h144" stroke="#D9CFDF" stroke-width="3"/>
+</svg>

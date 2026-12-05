@@ -27,4 +27,4 @@ Review 1 deadline as supplied — Thursday, November 12, 2026, 2:30 p.m. Eastern
 
 ## Current checkpoint status
 
-Three case-study drafts and a résumé draft are included. The repository README lists the GitHub Pages address above. Live loading and case-study/résumé navigation checks remain to be recorded. The Signal Garden address and reciprocal link are pending, as are source project artifacts, partner feedback and reviewer retry. Employer sources retain their November 12 review date.
+Three case-study drafts, a résumé draft, a dusk-inspired portfolio hero illustration, and three original project illustrations are included. The illustrations are custom SVG artwork, not screenshots of the working project software. The repository README lists the GitHub Pages address above. Live loading and case-study/résumé navigation checks remain to be recorded. The Signal Garden address and reciprocal link are pending, as are source project artifacts, partner feedback and reviewer retry. Employer sources retain their November 12 review date.
