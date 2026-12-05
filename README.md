@@ -10,7 +10,7 @@ The site address is present, but its live response and its browser navigation st
 
 ## Updating GitHub Pages
 
-1. Upload updated site files to the root of [the Portfolio repository](https://github.com/priyabriya/IS218-Career-Research) on `main`. Keep `index.html`, `style.css`, and `presentation.js` together at the root.
+1. Upload updated site files to the root of [the Portfolio repository](https://github.com/priyabriya/IS218-Career-Research) on `main`. Keep `index.html`, `style.css`, `presentation.js`, and the `assets` folder together at the repository root.
 2. Confirm Settings → Pages still uses **Deploy from a branch**, **main** and **/(root)**. GitHub Pages publishes updates from the configured source. [GitHub publishing instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 3. After the deployment completes, visit the Pages address above. Open Case studies and Résumé from the page navigation and confirm each section appears. Try both presentation options.
 4. Signal Garden is still awaiting its published URL. Add that exact address under Related work here, and add a return link to this Portfolio site in Signal Garden. Test both directions on the published sites before closing issue #1.

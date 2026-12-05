@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 330" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">A path in progress</title>
+  <desc id="desc">Three stepping points rise along a curved path, from a steady foundation toward a wider horizon.</desc>
+  <path d="M18 287H602" stroke="#D8D1DF" stroke-width="1"/>
+  <path d="M34 266C118 263 144 226 218 226S324 212 371 162C413 118 456 113 586 48" stroke="#9B85AA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9"/>
+  <path d="M34 266C118 263 144 226 218 226S324 212 371 162C413 118 456 113 586 48" stroke="#B4A1C0" stroke-width="1" stroke-linecap="round"/>
+  <circle cx="102" cy="257" r="21" fill="#F3EFF6" stroke="#C6B8CF"/>
+  <circle cx="102" cy="257" r="7" fill="#766180"/>
+  <circle cx="287" cy="213" r="26" fill="#F3EFF6" stroke="#C6B8CF"/>
+  <circle cx="287" cy="213" r="9" fill="#766180"/>
+  <circle cx="469" cy="102" r="31" fill="#F3EFF6" stroke="#C6B8CF"/>
+  <circle cx="469" cy="102" r="11" fill="#766180"/>
+  <circle cx="469" cy="102" r="18" stroke="#D8CCDF"/>
+  <path d="M448 56H490M469 35V77" stroke="#C6B8CF" stroke-width="1"/>
+  <path d="M513 79L520 86M418 117L425 124M114 213L121 220" stroke="#A88EB6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M68 295h68M253 295h68M431 295h76" stroke="#D8D1DF" stroke-width="1"/>
+  <path d="M89 289l6 6-6 6M274 289l6 6-6 6M452 289l6 6-6 6" stroke="#927D9E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -22,3 +22,37 @@ body[data-presentation="systems"] .map{transform:none;background:#e4edf8;border-
 body[data-presentation="systems"] .decision{border-color:#2d5e98}
 @media(max-width:900px){body[data-presentation="systems"] .case-grid{grid-template-columns:1fr}.case dl{display:block}.case dd{margin:4px 0 16px}}
 @media print{header,.presentation,.map{display:none}body{background:white;color:black}main{width:100%}.case-grid{display:block}.case{break-inside:avoid}a{color:inherit}}
+
+/* A quiet lavender accent gives the portfolio warmth while preserving its clear, work-first tone. */
+:root{--lavender-ink:#62516f;--lavender-mid:#8e7a9c;--lavender-line:#d9d0df;--lavender-wash:#f5f1f7;--lavender-paper:#fcfafd}
+body{background:var(--lavender-paper)}
+header{border-color:var(--lavender-line)}
+.mark{background:var(--lavender-ink);color:#fff}
+.eyebrow,small,.index{color:#655b6e}
+.eyebrow i{background:#9a83a7}
+h1 em{color:var(--lavender-ink)}
+a{color:#5f4e6b}
+a:focus-visible,summary:focus-visible{outline-color:#8d709e}
+.map{background-color:#f2edf5;background-image:radial-gradient(#b8a7c033 1px,transparent 1px);background-size:18px 18px;border-color:#d4c8db;transform:none;box-shadow:0 12px 34px #4c38500d}
+.maphead,.mapfoot{color:#55475f}
+.maphead{border-color:#d1c5d8}
+.mapfoot{border-color:#d1c5d8}
+.mapbody strong{color:#594968}
+.lines i:after{color:#8e789b}
+.lines i:before{border-color:#b2a2bb}
+.status,.tag{background:#f0eaf3;color:#5f4e6b}
+article{border-color:#8c7898;background:#f7f3f8}
+article:nth-child(2){background:#f2eef5;border-color:#aa98b2}
+.decision{border-color:#8b7697}
+.draftnote{background:#f4eff6;border-color:#9d88a8}
+.draftnote strong{color:#594968}
+.presentation{border-color:#d2c7d9}
+input{accent-color:#725d80}
+.ambition-art{display:block;width:100%;height:auto;margin:14px 0 4px}
+body[data-presentation="systems"]{background:#f8f5fa;color:#2c2631}
+body[data-presentation="systems"] h1 em{color:#645271}
+body[data-presentation="systems"] article{background:#fff;border-color:#d4c9dc;border-top-color:#806c8c;box-shadow:0 7px 24px #46354b0a}
+body[data-presentation="systems"] article:nth-child(2){border-top-color:#a18eaa}
+body[data-presentation="systems"] a{color:#594968}
+body[data-presentation="systems"] .map{background:#f2edf5;border-color:#d4c8db;box-shadow:0 12px 34px #4c38500d}
+body[data-presentation="systems"] .decision{border-color:#8b7697}
