@@ -104,3 +104,12 @@ body[data-presentation="systems"] .mast{background:#ece6f1}
 body[data-presentation="systems"] .case{background:#fffdfd}
 body[data-presentation="systems"] .case-art{margin-bottom:18px}
 @media(max-width:760px){.mast{padding:30px 22px}.mast:before{background:linear-gradient(180deg,#f5f1f7ed,#eee7f2a6 60%,transparent)}.map{width:100%}.ambition-art{width:calc(100% + 32px);margin-inline:-16px}.meta{padding:10px}.case{padding:18px}.case-art{width:calc(100% + 36px);margin:-18px -18px 18px}}
+
+.related-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:20px 0 24px}
+.related-card{min-height:190px;padding:24px;background:#fffdfd;border:1px solid #ded5e3;border-top:3px solid #8d7898;border-radius:5px;box-shadow:0 12px 38px #4031480a}
+.related-card:nth-child(2){border-top-color:#c4867e}
+.related-card h3{margin:12px 0 6px;font-size:32px}
+.related-card p{color:#625b69;margin-bottom:18px}
+.related-card a{display:inline-block;font-weight:650}
+body[data-presentation="systems"] .related-card{background:white;border-color:#d4c9dc;border-top-color:#806c8c}
+@media(max-width:600px){.related-grid{grid-template-columns:1fr}.related-card{min-height:0}}
