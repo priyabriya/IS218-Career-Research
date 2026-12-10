@@ -17,6 +17,6 @@ Related projects:
 - [Customer Studio](https://github.com/priyabriya/Group-Customer-Studio)
 
 
- # What I built. and why
+ # What I built and why
 
 I built a browsable portfolio that brings my résumé, selected projects, professional links and career-direction comparison together in one place. I used a calm lavender palette and simple 3D forms to express ambition without making the page feel busy. I placed the **Find me online** card before the project section so visitors can quickly reach my LinkedIn and GitHub. Removing the Personal site button and giving the remaining buttons equal width made that card simpler and more balanced.
